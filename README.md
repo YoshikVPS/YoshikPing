@@ -1,180 +1,170 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YoshikVPS/YoshikPing/main/photo_2026-02-07_07-40-29.jpg" width="230" style="border-radius: 22px; box-shadow: 0 12px 35px rgba(0,0,0,0.65);" alt="Yoshik Ping Official Logo" />
+<img src="https://raw.githubusercontent.com/YoshikVPS/YoshikPing/main/photo_2026-02-07_07-40-29.jpg" width="220" style="border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.6);" alt="Yoshik Ping Official Logo" />
 
 <br/><br/>
 
-# <img src="https://raw.githubusercontent.com/YoshikVPS/YoshikPing/main/photo_2026-02-07_07-40-29.jpg" width="36" style="vertical-align: middle; border-radius: 6px;" /> یوشیک پینگ نسخه ۴.۰ &nbsp;|&nbsp; 🇬🇧 Yoshik Ping Engine `v4.0`
+# ⚡️ Yoshik Ping v5.0 — Quantum Core
 
-### سامانه ابری پایش عمیق ترافیک مرزی، اسکنر ریزالور و تانل DNS، و ماتریس لایه‌های وب
+### Enterprise Cross-Border Network Telemetry & Deep Layer 4/7 Protocol Sentinel
+**Serverless Monolithic GitHub Action • Microsoft Azure Edge Runners • Zero-File Dependency**
 
-**Serverless Cross-Border Deep Telemetry, DNS Tunnel Sentinel & Modern Web Matrix (H1/H2/H3)**
-
-[![Engine Status](https://img.shields.io/badge/Engine-Active%20%7C%20v4.0%20Quantum-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://github.com/YoshikVPS/YoshikPing/actions)
-[![Language](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![QUIC Ready](https://img.shields.io/badge/HTTP%2F3-QUIC%20Enabled-8A2BE2?style=for-the-badge&logo=cloudflare&logoColor=white)](#-ماتریس-فنی-تحلیل-پروتکل‌ها-و-سوکت‌ها)
-[![Telegram Channel](https://img.shields.io/badge/Telegram-YoshikVPS-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YoshikVPS)
-[![Releases Archive](https://img.shields.io/badge/Source-Download%20ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YoshikVPS/YoshikPing/releases)
-
-<br/>
-
-[![1-Click Fork](https://img.shields.io/badge/⚡️_پورت_سریع_مخزن-Fork_Repository-orange?style=for-the-badge&logo=git&logoColor=white)](https://github.com/YoshikVPS/YoshikPing/fork)
-[![Open Issue](https://img.shields.io/badge/💬_داشبورد_اجرایی-Run_Diagnostics-blueviolet?style=for-the-badge&logo=github)](https://github.com/YoshikVPS/YoshikPing/issues/new)
-[![Download Latest ZIP](https://img.shields.io/badge/📦_دانلود_مستقیم_فایل_زیپ-Latest_ZIP-success?style=for-the-badge&logo=files&logoColor=white)](https://github.com/YoshikVPS/YoshikPing/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v5.0%20Quantum%20Core-blue?style=for-the-badge&logo=github)](https://github.com/YoshikVPS/YoshikPing/releases/latest)
+[![Architecture](https://img.shields.io/badge/Architecture-Monolithic%20Single--File-success?style=for-the-badge&logo=yaml)](https://github.com/YoshikVPS/YoshikPing)
+[![Engine](https://img.shields.io/badge/Engine-Python%203.10%20Inline-yellow?style=for-the-badge&logo=python)](https://python.org)
+[![Cloud](https://img.shields.io/badge/Cloud-Azure%20Edge%20Runners-0078D4?style=for-the-badge&logo=microsoftazure)](https://github.com/YoshikVPS/YoshikPing/actions)
+[![HTTP/3 Ready](https://img.shields.io/badge/HTTP%2F3-QUIC%20Enabled-8A2BE2?style=for-the-badge&logo=cloudflare)](#-protocol-inspection-matrix)
+[![Telegram Channel](https://img.shields.io/badge/Telegram-@YoshikVPS-2CA5E0?style=for-the-badge&logo=telegram)](https://t.me/YoshikVPS)
 
 <br/>
 
-**<a href="#persian-docs">📖 مطالعه مستندات جامع مهندسی فارسی و سناریوهای شبکه</a>** &nbsp; | &nbsp; **<a href="#english-docs">🇬🇧 Jump to English Documentation</a>**
+[![Fork Repository](https://img.shields.io/badge/⚡️_1--Click_Fork-Fork_Repo-orange?style=for-the-badge&logo=git&logoColor=white)](https://github.com/YoshikVPS/YoshikPing/fork)
+[![Open Diagnostics](https://img.shields.io/badge/💬_Run_Diagnostics-Open_Issue-blueviolet?style=for-the-badge&logo=github)](https://github.com/YoshikVPS/YoshikPing/issues/new)
+[![Download Latest ZIP](https://img.shields.io/badge/📦_Download_Release-Latest_ZIP-2ea44f?style=for-the-badge&logo=files&logoColor=white)](https://github.com/YoshikVPS/YoshikPing/releases/latest)
+
+<br/>
+
+🌐 **Language Selector:** **English (Default)** &nbsp;|&nbsp; **[🇮🇷 جهت مطالعه مستندات جامع به زبان فارسی کلیک کنید](README_FA.md)**
 
 </div>
 
 ---
 
-<a id="persian-docs"></a>
+## 🏗 End-to-End Architectural Pipeline (v5.0 Quantum Flow)
 
-# <img src="https://raw.githubusercontent.com/YoshikVPS/YoshikPing/main/photo_2026-02-07_07-40-29.jpg" width="32" style="vertical-align: middle; border-radius: 5px;" /> مستندات تخصصی فارسی | سامانه یوشیک پینگ ۴.۰
-
-### <img src="https://raw.githubusercontent.com/YoshikVPS/YoshikPing/main/photo_2026-02-07_07-40-29.jpg" width="22" style="vertical-align: middle;" /> این پروژه دقیقاً چطور کار می‌کند؟ (نمای سه‌بعدی از بیرون مرز به داخل)
+The diagram below illustrates the end-to-end data lifecycle, from triggering ChatOps commands within Iran to high-precision edge cross-border probing and real-time multi-channel reporting:
 
 ```mermaid
-flowchart TD
-    A["🧑‍💻 شما در ایران<br/>یک کامنت در Issue می‌نویسید"] -->|"GitHub Webhook"| B["⚙️ GitHub Actions<br/>Workflow فعال می‌شود"]
-    B --> C["☁️ رانر ابری Microsoft Azure<br/>(خارج از کشور)<br/>Yoshik Ping Engine v4.0"]
-    C --> D1["🔌 موتور /ping تا ۱۰۰۰ تارگت<br/>TCP - UDP - H1 - H2 - H3 QUIC"]
-    C --> D2["🛡 موتور /dns اسکنر ریزالور<br/>تست پورت ۵۳ + عبور پکت تانل"]
-    D1 --> E["🌍 مسیر بین‌المللی<br/>از رانر خارجی به سمت مرز ایران"]
-    D2 --> E
-    E --> F["🎯 مقصد شما<br/>سرور - دامنه - ریزالور - پورت"]
-    F -->|"پاسخ یا تایم‌اوت"| G["📊 تحلیل و خروجی<br/>UP / DOWN / Tunnel Ready"]
-    G --> H1["💬 کامنت همان Issue<br/>با لینک مستقیم و مشخصات"]
-    G --> H2["📲 کانال تلگرام<br/>کادر بازشونده + فایل پیوست"]
-    G --> H3["🗂 آرشیو در مخزن<br/>پوشه‌های ping و dns"]
-    H1 --> I["✅ پایش کامل ترافیک مرزی<br/>بدون نیاز به سرور خارجی"]
-    H2 --> I
-    H3 --> I
+flowchart LR
+    subgraph Ingress ["1. Command Ingress"]
+        direction TB
+        A["🧑‍💻 Admin Operator<br/><b>Issue Comment ChatOps</b>"] -->|"GitHub Webhook"| B["🛡 Access Validator<br/><b>Secrets & Auth Gate</b>"]
+    end
 
-    style A fill:#1f2937,stroke:#60a5fa,stroke-width:2px,color:#fff
-    style B fill:#312e81,stroke:#818cf8,stroke-width:2px,color:#fff
-    style C fill:#0c4a6e,stroke:#38bdf8,stroke-width:3px,color:#fff
-    style D1 fill:#7c2d12,stroke:#fb923c,stroke-width:2px,color:#fff
-    style D2 fill:#065f46,stroke:#34d399,stroke-width:2px,color:#fff
-    style E fill:#78350f,stroke:#fbbf24,stroke-width:2px,color:#fff
-    style F fill:#064e3b,stroke:#34d399,stroke-width:2px,color:#fff
-    style G fill:#1e3a8a,stroke:#60a5fa,stroke-width:2px,color:#fff
-    style H1 fill:#134e4a,stroke:#2dd4bf,stroke-width:2px,color:#fff
-    style H2 fill:#1e40af,stroke:#3b82f6,stroke-width:2px,color:#fff
-    style H3 fill:#3730a3,stroke:#818cf8,stroke-width:2px,color:#fff
-    style I fill:#14532d,stroke:#4ade80,stroke-width:3px,color:#fff
+    subgraph CloudRunner ["2. Azure Cloud Edge Infrastructure"]
+        direction TB
+        B -->|"Authorized Execution"| C["☁️ Ubuntu Azure Runner<br/><b>Outside Iran Borders</b>"]
+        C --> D["⚙️ Yoshik Quantum Engine<br/><b>Monolithic Inline Python</b>"]
+    end
+
+    subgraph Probing ["3. Deep Layer 4 & 7 Probes"]
+        direction TB
+        D --> P1["🔌 Layer 4: TCP<br/><b>3-Way Handshake</b>"]
+        D --> P2["⚡️ Layer 4: UDP<br/><b>Active Datagram Check</b>"]
+        D --> P3["🌐 Layer 7: HTTP/1.1<br/><b>Cleartext & TLS 1.3</b>"]
+        D --> P4["🚀 Layer 7: HTTP/2<br/><b>ALPN Multiplexing</b>"]
+        D --> P5["🛡 Layer 7: HTTP/3<br/><b>QUIC Initial Probe</b>"]
+    end
+
+    subgraph Destination ["4. Edge Targets & Borders"]
+        direction TB
+        P1 & P2 & P3 & P4 & P5 -->|"Cross-Border Telemetry"| E["🎯 Destination Targets<br/><b>IPs, CDNs & Edge Nodes</b>"]
+        E -->|"Real RTT & Drop Rate"| F["📊 Quantum Telemetry Aggregator<br/><b>High-Precision Timers</b>"]
+    end
+
+    subgraph Egress ["5. Multi-Channel Egress"]
+        direction TB
+        F --> O1["💬 Issue Dashboard<br/><b>Comprehensive Markdown Table</b>"]
+        F --> O2["📁 Repository Storage<br/><b>ping/*.txt Log Archive</b>"]
+        F --> O3["📢 Telegram Dispatch<br/><b>Expandable Quote & TXT Doc</b>"]
+    end
+
+    Ingress --> CloudRunner
+    CloudRunner --> Probing
+    Probing --> Destination
+    Destination --> Egress
+
+    style Ingress fill:#1e1e2e,stroke:#cba6f7,stroke-width:2px,color:#fff
+    style CloudRunner fill:#181825,stroke:#89b4fa,stroke-width:2px,color:#fff
+    style Probing fill:#11111b,stroke:#f9e2af,stroke-width:2px,color:#fff
+    style Destination fill:#181825,stroke:#f38ba8,stroke-width:2px,color:#fff
+    style Egress fill:#1e1e2e,stroke:#a6e3a1,stroke-width:2px,color:#fff
 ```
 
 ---
 
-### <img src="https://raw.githubusercontent.com/YoshikVPS/YoshikPing/main/photo_2026-02-07_07-40-29.jpg" width="22" style="vertical-align: middle;" /> قابلیت‌های جدید در نسخه ۴.۰
+## 🚀 Key Evolutionary Features in Version 5.0
 
-1. **موتور تست ریزالور و تانل DNS (`/dns`):**
-   - تست موازی و ایمن لیست‌های طولانی آی‌پی روی پورت ۵۳ (`udp` و `tcp`) با الهام از ساختار **WhiteDNS / CottenDNS**.
-   - بررسی واقعی بودن ریزالور و تست عبور پکت‌های ساب‌دامین/تانل.
-   - تخمین زمان اتمام اسکن در شروع کار و ذخیره ریزالورهای سالم در پوشه جداگانه `dns/` با تاریخ شمسی.
-2. **ارتقای موتور `/ping` به مقیاس ۱۰۰۰ تارگت:**
-   - بهینه‌سازی همزمانی برای تست روان تا ۱۰۰۰ دامنه و آی‌پی همزمان.
-   - استفاده از **نقل‌قول بازشونده تلگرام (`Expandable Blockquote`)** برای نمایش تمیز گزارش‌های طولانی و ارسال خودکار فایل `.txt` در صورت عبور از سقف ۴۰۹۶ کاراکتر.
-   - نمایش ثابت IP عمومی رانر اکشنز در خروجی هر دو موتور.
-
----
-
-### <img src="https://raw.githubusercontent.com/YoshikVPS/YoshikPing/main/photo_2026-02-07_07-40-29.jpg" width="22" style="vertical-align: middle;" /> دستورات کاربردی در ایشیو (ChatOps v4.0)
-
-تمامی دستورات در بخش کامنت‌های **Issue** مخزن ثبت می‌شوند:
-
-#### حالت ۱: پایش عمیق لایه ۴ و ۷ شبکه (`/ping`)
-
-پایش همزمان تا ۱۰۰۰ تارگت، نمایش IP رانر، ذخیره در `ping/` و ارسال گزارش فشرده به کانال تلگرام:
-
-```text
-/ping arvancloud.ir:443(https) cloudflare.com:443(https:h3,udp) 1.1.1.1:53(udp) (تایم)-1 @YoshikVPSBOT
-```
-
-*(برای خروجی خالص IPهای سالم، فلگ `-txt` را اضافه کنید: `(تایم)-1-txt`)*.
-
-#### حالت ۲: اسکن ریزالور و تانل DNS (`/dns`)
-
-تست موازی لیست ریزالورها روی پورت ۵۳ (`udp`، `tcp` یا هر دو) و ذخیره سالم‌ها در پوشه `dns/`:
-
-```text
-/dns 1.1.1.1:53(udp,tcp) 8.8.8.8:53(udp) -txt @YoshikVPSBOT
-```
-
-*(اگر `@YoshikVPSBOT` را نگذارید، اسکن انجام و در مخزن ذخیره می‌شود اما در کانال منتشر نمی‌شود).*
-
-#### حالت ۳: بایگانی هوشمند سورس پروژه (`بایگانی`)
-
-بسته‌بندی فایل‌های اصلی در قالب ZIP، ثبت در بخش Releases با تگ `v4.0`، جلوگیری از نسخه تکراری و اطلاع‌رسانی در تلگرام:
-
-```text
-بایگانی-@YoshikVPSBOT
-```
-
-#### حالت ۴: پاک‌سازی سوابق و پوشه‌های لاگ
-
-- تخلیه تاریخچه تب Actions: **`اکشنز-پاک`**
-- حذف دو مرحله‌ای پوشه‌های `ping/` و `dns/`: **`پاکسازی`**
+- **Unified Monolithic Architecture (Zero-File Dependency):** The entire Python network engine is embedded directly inline inside the GitHub Actions workflow (`.github/workflows/yoshik_ping.yml`). No secondary scripts or loose repository files required.
+- **True UDP Drop Detection (Zero False Positives):** Eradicated the legacy 2200ms socket timeout estimation bug. Inactive UDP targets are strictly tagged as `TIMEOUT` instead of falsely reporting 100% reachability.
+- **Dual Timestamping with Tehran Timezone:** All outputs (Telegram, Issue comments, and repository logs) strictly distinguish between test start and completion:
+  `🟢 Start Time: HH:MM:SS | 🔴 End Time: HH:MM:SS (Tehran Standard Time)`.
+- **Smart Telegram Buffer & Truncation Guard:** Automatically adapts to Telegram’s 4096-character limit by grouping targets inside `<blockquote expandable>` at a safe ~3100 character threshold, gracefully slicing over-sized single targets and automatically attaching the complete raw `.txt` log file via `sendDocument`.
+- **Socket Descriptor Leak Prevention:** All network probe sockets (`TCP`, `UDP`, `H2`, `H3`) are strictly closed via `try ... finally` blocks, preventing OS-level descriptor exhaustion (`Errno 24: Too many open files`) during continuous 59-minute stress sweeps.
+- **Auto-Retrying Git Push:** Built-in 5-attempt retry loop with `git pull --rebase` prevents workflow race conditions and concurrency conflicts.
 
 ---
 
-### <img src="https://raw.githubusercontent.com/YoshikVPS/YoshikPing/main/photo_2026-02-07_07-40-29.jpg" width="22" style="vertical-align: middle;" /> ماتریس فنی تحلیل پروتکل‌ها و سوکت‌ها
+## 🔬 Protocol Inspection Matrix
 
-| پروتکل         | لایه شبکه | شیوه راستی‌آزمایی سوکت                                       | وضعیت سالم (UP)                                | ماهیت خطا و مسدودی (DOWN)                 |
-| :------------: | :-------: | :----------------------------------------------------------- | :--------------------------------------------- | :---------------------------------------- |
-| **`TCP`**      | لایه ۴    | هندشیک کامل سیستم‌عامل (`SYN ➔ SYN/ACK ➔ ACK`)               | برقراری سوکت زیر ۲.۸ ثانیه                     | بسته بودن پورت / دراپ پکت در فایروال مرزی |
-| **`UDP`**      | لایه ۴    | ارسال پکت تعاملی دیتگرام و تحلیل پاسخ / عدم دریافت خطای پورت | دریافت دیتاگرام بازگشتی یا عدم وجود Unreachable | تایم‌اوت سوکت / مسدودی کامل پروتکل UDP    |
-| **`DNS`**      | لایه ۷/۴  | ارسال کوئری استاندارد + کوئری تصادفی ساب‌دامین تانل          | پاسخ معتبر `RCODE=0` و عبور پکت تانل           | تایم‌اوت / هایجک / مسدودی ساب‌دامین       |
-| **`HTTP/1.1`** | لایه ۷    | درخواست وب استاندارد با متد GET به همراه هدر                 | دریافت پاسخ معتبر با کدهای استاندارد           | دراپ اتصال در لبه / خطای سرور             |
-| **`HTTP/2`**   | لایه ۷    | هندشیک TLS 1.3 به همراه مذاکره ALPN پروتکل `h2`              | موفقیت مذاکره مالتی‌پلکسینگ                    | عدم پشتیبانی از H2 / فیلتر هندشیک امن     |
-| **`HTTP/3`**   | لایه ۷    | ارسال پکت اولیه QUIC Initial بر بستر UDP دیتگرام             | دریافت ریسپانس معتبر پروتکل QUIC               | دراپ ترافیک QUIC در فایروال لبه مرزی      |
+| Protocol Token | Network Layer | Validation & Socket Handshake Methodology | Verified Healthy State (UP) | Identified Impairment (DOWN) |
+| :---: | :---: | :--- | :--- | :--- |
+| **`tcp`** | **Layer 4** | Full OS 3-Way Handshake (`SYN ➔ SYN/ACK ➔ ACK`) with precise timer | Socket connection established under 2.8s | Port closed, dropped SYN packets, or RST injection |
+| **`udp`** | **Layer 4** | Active datagram exchange; validates real packet return (DNS on port 53) | Valid datagram reply received | **Zero False-Positive:** Drops tagged as TIMEOUT |
+| **`http`** / **`http:h1`** | **Layer 7** | Cleartext HTTP request using standard GET method | Valid HTTP response headers received | Port closed, routing block, or connection reset |
+| **`https`** / **`https:h1`** | **Layer 7** | TLS 1.3 Cryptographic Handshake & HTTP GET request | Valid SSL handshake & HTTP response code | SNI filtering, certificate spoofing, or timeout |
+| **`https:h2`** | **Layer 7** | TLS negotiation with ALPN protocol extension matching `h2` | Multiplexed ALPN session verified | ALPN stripping, TLS block, or HTTP/2 unsupported |
+| **`https:h3`** / **`http:h3`** | **Layer 7** | Crafted binary QUIC Initial Packet injected over UDP datagram | Valid QUIC cryptographic initial response | UDP blocking, QUIC protocol drop at border firewall |
 
-> **📌 نکته:** برای تعیین لایه در دستور، از علامت دونقطه (`:`) بعد از نام پروتکل وب استفاده می‌کنی:
->
+> **📌 Protocol Syntax Hint:** Specify sub-protocols with a colon (`:`):
 > ```text
-> https:h1
-> https:h2
-> https:h3
+> https:h1        -> TLS + HTTP/1.1
+> https:h2        -> TLS + HTTP/2 ALPN
+> https:h3        -> UDP + QUIC Handshake
+> https:h1,h2,h3  -> Evaluates all modern web layers simultaneously
 > ```
 
 ---
 
-### <img src="https://raw.githubusercontent.com/YoshikVPS/YoshikPing/main/photo_2026-02-07_07-40-29.jpg" width="22" style="vertical-align: middle;" /> آموزش گام‌به‌گام راه‌اندازی روی مخزن شخصی
+## 💬 ChatOps Command Reference
 
-1. **Fork کردن مخزن:** روی گزینه Fork در بالای صفحه کلیک کنید.
-2. **فعال‌سازی دسترسی‌های ورک‌فلو:** در مسیر **Settings ➔ Actions ➔ General** بخش **Workflow permissions** گزینه **Read and write permissions** را انتخاب و **Save** کنید.
-3. **ثبت متغیرهای محرمانه (Secrets):** در مسیر **Settings ➔ Secrets and variables ➔ Actions** موارد زیر را ثبت کنید:
-   - `ADMIN_USERNAME`: نام کاربری گیت‌هاب شما.
-   - `TELEGRAM_BOT_TOKEN`: توکن بات تلگرام (اختیاری).
-   - `TELEGRAM_CHANNEL_ID`: آیدی کانال تلگرام همراه با `@` (مثال: `@YoshikVPS`).
-4. **شروع کار:** در تب **Issues** یک Issue باز کرده و دستورات بالا را ارسال کنید.
+All operations are managed via GitHub Issue comments:
+
+### 1. Cross-Border Deep Ping (`/ping`)
+
+Monitors up to 1000+ targets simultaneously across various ports and protocols:
+
+```text
+/ping 1.1.1.1:443(tcp),53(udp) cloudflare.com:443(https:h1,h2,h3) (تایم)-2 @YoshikVPSBOT
+```
+
+- **Continuous Duration:** Use `(تایم)-<minutes>` (e.g. `(تایم)-5` for 5 minutes of continuous monitoring).
+- **Pure IP Output for Scripts:** Append `-txt` to generate a plain IP-only list: `(تایم)-1-txt`.
+- **Telegram Publishing:** Include `@YoshikVPSBOT` to dispatch the report to your Telegram channel.
+
+### 2. Smart Release Archiver (`بایگانی`)
+
+Compresses all source files into a timestamped ZIP release with deduplication guards:
+
+```text
+بایگانی @YoshikVPSBOT
+```
+
+### 3. Repository & Actions Maintenance
+
+- **Purge Actions History:** Comment **`اکشنز-پاک`** to instantly delete old workflow runs.
+- **Purge Log Archive:** Comment **`پاکسازی`** to trigger a two-step confirmation (reply with "بله" within 60s) to clear the `ping/` directory.
 
 ---
 
-<a id="english-docs"></a>
+## ⚙️ 1-Minute Quick Start Guide
 
-# 🇬🇧 English Technical Documentation
-
-An enterprise-grade, serverless cross-border network telemetry sentinel deployed on Microsoft Azure runner infrastructure via GitHub Actions ChatOps.
-
-## 🚀 Key Capabilities in Version 4.0
-
-- **High-Scale Web & L4 Matrix (`/ping`):** Supports up to 1000+ concurrent targets across TCP, UDP, HTTP/1.1, HTTP/2 ALPN, and HTTP/3 QUIC.
-- **DNS Resolver & Tunneling Sentinel (`/dns`):** Parallel UDP/TCP port 53 validation and tunneling packet reachability checks (inspired by WhiteDNS/CottenDNS), archived in `dns/`.
-- **Telegram HTML & Expandable Blockquotes:** Clean collapsible reports with automatic `.txt` document attachment for large outputs.
-- **Smart Release Archiver (`بایگانی`) & History Purger (`اکشنز-پاک`).**
+1. **Fork this repository:** Click the **Fork** button at the top right of this page.
+2. **Enable Workflow Permissions:** Navigate to **Settings ➔ Actions ➔ General**, locate **Workflow permissions**, select **Read and write permissions**, and click **Save**.
+3. **Configure Secrets:** Under **Settings ➔ Secrets and variables ➔ Actions**, add:
+   - `ADMIN_USERNAME`: Your GitHub username (enforces strict authorization).
+   - `TELEGRAM_BOT_TOKEN`: Your Telegram Bot API token (optional).
+   - `TELEGRAM_CHANNEL_ID`: Your Telegram channel handle or ID, e.g. `@YoshikVPS` (optional).
+4. **Launch Diagnostics:** Open a new **Issue** in your repository and post any of the ChatOps commands above.
 
 ---
 
 ```text
 ================================================================================
-           📡 YOSHIK VPS NETWORK ENGINEERING & CLOUD TELEMETRY LAB
+           📡 YOSHIK VPS CLOUD NETWORK TELEMETRY SENTINEL
 ================================================================================
 ```
 
-| 👨‍💻 System Architect                          | 🌐 Organization             | 🛡 Core License      | ⚡️ Engine Status       |
-| :-------------------------------------------: | :------------------------: | :-----------------: | :--------------------: |
-| [**YoshikVPS**](https://github.com/YoshikVPS) | **Yoshik VPS Network Lab** | **MIT Open Source** | **v4.0 Quantum Ready** |
+| 👨‍💻 System Architect | 🌐 Organization | 🛡 Core License | ⚡️ Engine Status |
+| :---: | :---: | :---: | :---: |
+| [**YoshikVPS**](https://github.com/YoshikVPS) | **Yoshik VPS Network Lab** | **MIT Open Source** | **v5.0 Quantum Ready** |
