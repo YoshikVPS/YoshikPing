@@ -24,7 +24,7 @@
 
 <br/>
 
-🌐 **Language Selector:** **English (Default)** &nbsp;|&nbsp; **[🇮🇷 جهت مطالعه مستندات جامع به زبان فارسی کلیک کنید](README_FA.md)**
+🌐 **Language Selector:** **English (Current)** &nbsp;|&nbsp; **[🇮🇷 جهت مطالعه مستندات جامع به زبان فارسی کلیک کنید](README_FA.md)**
 
 </div>
 
@@ -142,8 +142,10 @@ Compresses all source files into a timestamped ZIP release with deduplication gu
 
 ### 3. Repository & Actions Maintenance
 
-- **Purge Actions History:** Comment **`اکشنز-پاک`** to instantly delete old workflow runs.
-- **Purge Log Archive:** Comment **`پاکسازی`** to trigger a two-step confirmation (reply with "بله" within 60s) to clear the `ping/` directory.
+| Comment Command | Operational Behavior |
+| :--- | :--- |
+| **`اکشنز-پاک`** | Instantly purges historical workflow run logs to maintain a clean repository. |
+| **`پاکسازی`** | Initiates a 2-step verification prompt (reply with "بله" within 60s) to clear the `ping/` archive. |
 
 ---
 
@@ -152,9 +154,13 @@ Compresses all source files into a timestamped ZIP release with deduplication gu
 1. **Fork this repository:** Click the **Fork** button at the top right of this page.
 2. **Enable Workflow Permissions:** Navigate to **Settings ➔ Actions ➔ General**, locate **Workflow permissions**, select **Read and write permissions**, and click **Save**.
 3. **Configure Secrets:** Under **Settings ➔ Secrets and variables ➔ Actions**, add:
-   - `ADMIN_USERNAME`: Your GitHub username (enforces strict authorization).
-   - `TELEGRAM_BOT_TOKEN`: Your Telegram Bot API token (optional).
-   - `TELEGRAM_CHANNEL_ID`: Your Telegram channel handle or ID, e.g. `@YoshikVPS` (optional).
+
+   | Secret Identifier | Requirement | Functional Purpose |
+   | :--- | :---: | :--- |
+   | `ADMIN_USERNAME` | Optional | Your GitHub handle to enforce strict command authorization. |
+   | `TELEGRAM_BOT_TOKEN` | Required for Telegram | Bot API token generated via Telegram BotFather. |
+   | `TELEGRAM_CHANNEL_ID` | Required for Telegram | Target Telegram Channel handle or ID (e.g. `@YoshikVPS`). |
+
 4. **Launch Diagnostics:** Open a new **Issue** in your repository and post any of the ChatOps commands above.
 
 ---
